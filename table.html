@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>강의 시간표</title>
+    <style>
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: center;
+        table-layout: fixed; /* 셀 너비를 일정하게 유지 */
+      }
+      th,
+      td {
+        border: 1px solid #ddd;
+        padding: 8px;
+        height: 50px;
+      }
+      thead {
+        background-color: #f2f2f2;
+      }
+      /* 시간 열 너비 조절 */
+      th:first-child,
+      td:first-child {
+        width: 50px;
+        background-color: #fafafa;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <thead>
+        <tr>
+          <th>시간</th>
+          <th>월</th>
+          <th>화</th>
+          <th>수</th>
+          <th>목</th>
+          <th>금</th>
+          <th>토</th>
+          <th>일</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- 9시 -->
+        <tr>
+          <td>9</td>
+          <td></td>
+          <td rowspan="2" style="background-color: #ff8a80">
+            웹프로그래밍<br />c6-0815
+          </td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <!-- 10시 -->
+        <tr>
+          <td>10</td>
+          <td></td>
+          <!-- 화요일은 위에서 rowspan -->
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <!-- 11시 -->
+        <tr>
+          <td>11</td>
+          <td></td>
+          <td style="background-color: #ffd54f">보안자료구조<br />c6-0833</td>
+          <td rowspan="2" style="background-color: #80cbc4">
+            서버구축및운영실습<br />c6-0832
+          </td>
+          <td rowspan="2" style="background-color: #64b5f6">
+            이해하기쉬운유비쿼터스세계<br />c7-0111
+          </td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <!-- 12시 -->
+        <tr>
+          <td>12</td>
+          <td></td>
+          <td></td>
+          <!-- 수, 목요일은 위에서 rowspan -->
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <!-- 1시 (13시) -->
+        <tr>
+          <td>1</td>
+          <td></td>
+          <td rowspan="2" style="background-color: #aed581">
+            English for Global Citizens III<br />c6-0443
+          </td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <!-- 2시 (14시) -->
+        <tr>
+          <td>2</td>
+          <td rowspan="2" style="background-color: #ff8a80">
+            웹프로그래밍<br />c6-0815
+          </td>
+          <!-- 화요일은 위에서 rowspan -->
+          <td rowspan="4" style="background-color: #ffb74d">
+            네트워크보안<br />c6-0815
+          </td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+        </tr>
+        <!-- 3시 (15시) -->
+        <tr>
+          <td>3</td>
+          <!-- 월요일은 위에서 rowspan -->
+          <td></td>
+          <!-- 수요일은 위에서 rowspan -->
+          <td></td>
+          <td rowspan="2" style="background-color: #9575cd; color: white">
+            컴퓨팅으로하는 문제해결
+          </td>
+          <td></td>
+          <td></td>
+        </tr>
+        <!-- 4시 (16시) -->
+        <tr>
+          <td>4</td>
+          <td rowspan="2" style="background-color: #ffd54f">
+            보안자료구조<br />c6-0833
+          </td>
+          <td rowspan="2" style="background-color: #80cbc4">
+            서버구축및운영실습<br />c6-0832
+          </td>
+          <!-- 수요일은 위에서 rowspan -->
+          <td></td>
+          <!-- 금요일은 위에서 rowspan -->
+          <td></td>
+          <td></td>
+        </tr>
+        <!-- 5시 (17시) -->
+        <tr>
+          <td>5</td>
+          <!-- 월, 화요일은 위에서 rowspan -->
+          <!-- 수요일은 위에서 rowspan -->
+          <td></td>
+          <td rowspan="2" style="background-color: #81c784">
+            지역축제와 문화예술
+          </td>
+          <td></td>
+          <td></td>
+        </tr>
+        <!-- 6시 (18시) -->
+        <tr>
+          <td>6</td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <td></td>
+          <!-- 금요일은 위에서 rowspan -->
+          <td></td>
+          <td></td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>

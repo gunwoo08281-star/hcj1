@@ -18,14 +18,17 @@ function showhtml() {
   document.getElementById('desc').innerHTML =
     '<h3>HTML</h3>은 구조적 웹문서를 작성하는데 사용하는 마크업언어이다.'
 }
-function showhtml() {
+function showcss() {
   document.getElementById('fig').src = 'img/caa3.png'
   document.getElementById('desc').innerHTML =
     '<span sytle="color:red">CSS3</span>는 HTML 문서의 스타일을 지정하기 위한 언어이다.'
 }
-function showhtml() {
+function showjs() {
   document.getElementById('fig').src = 'img/js.png'
   document.getElementById('desc').innerHTML =
     'Javascript는 웹을 위한 프로그래밍 언어이며 웹문서에서 동작을 실행할 수 있게 한다.'
 }
-function hide() {}
+function hide() {
+  document.getElementById('flg').src = ''
+  document.getElementById('desc').innerHTML = ''
+}

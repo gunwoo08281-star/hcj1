@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>회원가입 연습</title>
+  </head>
+  <body>
+    <!-- 메뉴 바 (이전 페이지들과 연결) -->
+    <nav>
+      <a href="index.html">홈으로</a> | <a href="list.html">리스트</a> |
+      <a href="table.html">시간표</a> |
+      <a href="media.html">미디어</a>
+    </nav>
+
+    <hr />
+
+    <h2>👤 신규 사용자 등록</h2>
+
+    <!-- 데이터를 서버로 보낼 때 쓰는 form 태그 -->
+    <form>
+      <!-- 1. 한 줄 입력칸 -->
+      <p>아이디: <input type="text" name="id" placeholder="아이디 입력" /></p>
+
+      <!-- 2. 비밀번호 (입력하면 별표로 보임) -->
+      <p>비밀번호: <input type="password" name="pw" /></p>
+
+      <!-- 3. 드롭다운 선택창 -->
+      <p>
+        소속 학과:
+        <select name="major">
+          <option value="cyber">정보보안학과</option>
+          <option value="com">컴퓨터공학과</option>
+          <option value="ai">인공지능학과</option>
+        </select>
+      </p>
+
+      <!-- 4. 라디오 버튼 (하나만 선택) -->
+      <p>
+        성별:
+        <input type="radio" name="gender" value="m" /> 남성
+        <input type="radio" name="gender" value="f" /> 여성
+      </p>
+
+      <!-- 5. 체크박스 (여러 개 선택) -->
+      <p>
+        관심과목:
+        <input type="checkbox" name="sub" value="html" /> HTML
+        <input type="checkbox" name="sub" value="css" /> CSS
+        <input type="checkbox" name="sub" value="js" /> Javascript
+      </p>
+
+      <!-- 6. 여러 줄 입력칸 -->
+      <p>
+        자기소개:<br />
+        <textarea name="intro" cols="30" rows="5"></textarea>
+      </p>
+
+      <!-- 7. 버튼들 -->
+      <p>
+        <input type="submit" value="가입하기" />
+        <input type="reset" value="다시쓰기" />
+      </p>
+    </form>
+  </body>
+</html>
